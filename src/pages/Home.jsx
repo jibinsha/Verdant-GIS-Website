@@ -17,15 +17,15 @@ function Home() {
         <div className="absolute inset-0 bg-black/60"></div>
 
         <div className="relative z-10 h-full flex flex-col justify-center items-center text-white text-center px-4">
-          <h1 className="text-6xl font-bold max-w-5xl">
+          <h1 className="text-4xl md:text-6xl font-bold max-w-5xl">
             GIS & Remote Sensing Solutions for Agriculture
           </h1>
           
-          <p className="mt-6 text-xl">
+          <p className="mt-6 text-lg md:text-xl">
             Mapping • Spatial Analysis • Precision Agriculture
           </p>
 
-          <div className="mt-8 flex gap-4">
+          <div className="mt-8 flex flex-col md:flex-row gap-4">
             <Link to="/request-quote">
             <button className="bg-green-600 px-6 py-3 rounded-lg">
               Get Quote
@@ -86,7 +86,7 @@ function Home() {
       Why Choose Verdant GIS?
     </h2>
 
-    <div className="grid md:grid-cols-4 gap-8">
+    <div className="grid grid-cols-2 md:grid-cols-4">
 
       <div>
         <h3 className="text-3xl font-bold">100+</h3>

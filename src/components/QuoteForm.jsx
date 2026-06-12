@@ -88,7 +88,7 @@ function QuoteForm() {
           value={formData.name}
           onChange={handleChange}
           required
-          className="w-full border-2 border-gray-200 p-4 rounded-xl mb-5 focus:outline-none focus:border-green-700 focus:ring-4 focus:ring-green-100 transition"
+          className="w-full border-2 border-gray-200 p-3 md:p-4 rounded-xl mb-5 focus:outline-none focus:border-green-700 focus:ring-4 focus:ring-green-100 transition"
         />
 
         <input

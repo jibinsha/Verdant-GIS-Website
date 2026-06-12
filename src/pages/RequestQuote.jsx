@@ -14,7 +14,7 @@ function RequestQuote() {
       {/* Hero Section */}
       <section className="bg-green-700 text-white py-12">
         <div className="max-w-6xl mx-auto text-center px-6">
-          <h1 className="text-5xl md:text-6xl font-bold">
+          <h1 className="text-5xl md:text-4xl md:text-6xl font-bold">
             Request a GIS Quote
           </h1>
 

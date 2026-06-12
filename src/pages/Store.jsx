@@ -15,7 +15,7 @@ function Store() {
             🚀 GIS STORE LAUNCHING SOON
           </div>
 
-          <h1 className="text-7xl md:text-8xl font-bold mt-8">
+          <h1 className="text-4xl md:text-7xl font-bold mt-8">
             Verdant GIS Store
           </h1>
 
@@ -25,7 +25,7 @@ function Store() {
             — All in One Place.
           </p>
 
-          <div className="mt-12 grid grid-cols-4 gap-4 max-w-3xl mx-auto">
+          <div className="mt-12 grid grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto">
 
             <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20">
               <h3 className="text-4xl font-bold">00</h3>
@@ -87,7 +87,7 @@ function Store() {
 
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
 
             <div className="bg-white border border-gray-100 rounded-3xl p-10 shadow-xl hover:-translate-y-3 hover:shadow-2xl transition">
 
