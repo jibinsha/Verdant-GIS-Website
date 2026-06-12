@@ -80,32 +80,32 @@ function Home() {
 </section>
 <section className="py-12 bg-green-700 text-white">
 
-  <div className="max-w-6xl mx-auto text-center">
+  <div className="max-w-6xl mx-auto px-6 text-center">
 
-    <h2 className="text-4xl font-bold mb-12">
+    <h2 className="text-4xl md:text-5xl font-bold mb-12">
       Why Choose Verdant GIS?
     </h2>
 
-    <div className="grid grid-cols-2 md:grid-cols-4">
+    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
 
       <div>
-        <h3 className="text-3xl font-bold">100+</h3>
-        <p>Maps Created</p>
+        <h3 className="text-5xl font-bold">100+</h3>
+        <p className="mt-2 text-lg">Maps Created</p>
       </div>
 
       <div>
-        <h3 className="text-3xl font-bold">GIS</h3>
-        <p>Expert Analysis</p>
+        <h3 className="text-5xl font-bold">GIS</h3>
+        <p className="mt-2 text-lg">Expert Analysis</p>
       </div>
 
       <div>
-        <h3 className="text-3xl font-bold">RS</h3>
-        <p>Remote Sensing Solutions</p>
+        <h3 className="text-5xl font-bold">RS</h3>
+        <p className="mt-2 text-lg">Remote Sensing Solutions</p>
       </div>
 
       <div>
-        <h3 className="text-3xl font-bold">24/7</h3>
-        <p>Support</p>
+        <h3 className="text-5xl font-bold">24/7</h3>
+        <p className="mt-2 text-lg">Support</p>
       </div>
 
     </div>
@@ -113,7 +113,6 @@ function Home() {
   </div>
 
 </section>
-
 <section className="py-16 bg-white">
 
   <h2 className="text-4xl font-bold text-center mb-12">
