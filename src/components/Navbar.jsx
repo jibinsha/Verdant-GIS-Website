@@ -60,12 +60,7 @@ function Navbar() {
                 GIS Store
               </Link>
 
-              <Link
-                to="/portfolio"
-                onClick={() => setIsOpen(false)}
-              >
-                Portfolio
-              </Link>
+            
 
               <Link
                 to="/blog"
